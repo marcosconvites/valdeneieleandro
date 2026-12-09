@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="Valdenei Junior & Leandro — 09 de janeiro de 2027, às 17h.">
+  <title>Valdenei Junior & Leandro | Nosso Casamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=abertura-sem-seta-03">
+</head>
+<body>
+  <section class="tela-envelope" id="telaEnvelope" aria-label="Envelope do convite">
+    <img class="imagem-envelope-inicial" src="imagens/envelope-valdenei-leandro.png" alt="Envelope de casamento de Valdenei Junior e Leandro. Toque para abrir o convite.">
+    <button class="botao-abrir-envelope" id="abrirEnvelope" type="button" aria-label="Abrir convite"></button>
+  </section>
+  <audio id="musicaConvite" src="audio/melodia-casamento.mp3" preload="auto" loop></audio>
+  <button class="controle-musica" id="controleMusica" type="button" aria-label="Desligar música" title="Desligar música">
+    <span class="icone-musica">♫</span><span class="texto-musica">MÚSICA</span>
+  </button>
+  <main class="conteudo-convite convite-bloqueado">
+    <section class="abertura" aria-label="Convite de casamento">
+      <div class="moldura">
+        <span class="ornamento ornamento-topo">✧</span>
+        <p class="sobrelinha">COM ALEGRIA, CONVIDAMOS VOCÊ</p>
+        <p class="titulo-intro">A celebrar o nosso amor</p>
+        <h1>Valdenei Junior <span>&</span> Leandro</h1>
+        <div class="divisor"><i></i><span>❦</span><i></i></div>
+        <p class="frase">Duas histórias, um só caminho.<br>Uma vida inteira para compartilhar.</p>
+        <div class="aliancas" aria-hidden="true"><span>○</span><span>○</span></div>
+        <span class="ornamento ornamento-base">✧</span>
+      </div>
+    </section>
+
+    <section class="mensagem secao revelar secao-com-enfeite bloco-com-foto bloco-mensagem">
+      <figure class="foto-integrada foto-mensagem" aria-hidden="true">
+        <img src="imagens/casal-decorativo-1.png" alt="" loading="lazy">
+      </figure>
+      <div class="flor-separadora" aria-hidden="true">❧ ❦ ❧</div>
+      <p class="etiqueta">UM DIA PARA GUARDAR</p>
+      <h2>O amor merece <br>ser celebrado.</h2>
+      <p class="texto">Com o carinho de nossas famílias e a alegria de compartilhar este momento, convidamos você para estar conosco no início de um novo capítulo da nossa história.</p>
+      <div class="raminho">— ❧ —</div>
+    </section>
+
+    <section class="detalhes secao revelar secao-com-enfeite bloco-com-foto bloco-data" id="detalhes">
+      <figure class="foto-integrada foto-data" aria-hidden="true">
+        <img src="imagens/casal-decorativo-2.png" alt="" loading="lazy">
+      </figure>
+      <div class="conteudo-data">
+      <p class="etiqueta">RESERVE ESTA DATA</p>
+      <div class="data-grande">
+        <span class="mes">JANEIRO</span>
+        <strong>09</strong>
+        <span class="ano">2027</span>
+      </div>
+      <p class="dia-hora">SÁBADO <span>•</span> ÀS 17H</p>
+      <div class="contagem" aria-label="Contagem regressiva para o casamento">
+        <div><strong id="dias">000</strong><span>DIAS</span></div>
+        <div><strong id="horas">00</strong><span>HORAS</span></div>
+        <div><strong id="minutos">00</strong><span>MIN</span></div>
+        <div><strong id="segundos">00</strong><span>SEG</span></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="local secao revelar secao-com-enfeite">
+      <p class="etiqueta">ONDE VAMOS CELEBRAR</p>
+      <h2>Esperamos por você</h2>
+      <div class="local-imagem">
+        <img src="imagens/local-recanto.jpg" alt="Ilustração do Recanto João Gouveia, local da celebração" loading="lazy">
+      </div>
+      <h3>Recanto João Gouveia</h3>
+      <p class="endereco">Av. Pará / Rod. GO-060<br>Setor Parque das Estrelas<br>Saída para Goiânia · Iporá – GO</p>
+      <a class="botao-mapa" href="https://maps.app.goo.gl/HgHdSHSeSfah65NQ6" target="_blank" rel="noopener noreferrer">
+        <span>⌖</span> VER LOCALIZAÇÃO
+      </a>
+      <p class="nota-local">A cerimônia e a comemoração acontecerão no mesmo local.</p>
+    </section>
+
+    <section class="presentes secao revelar" id="presentes">
+      <div class="flor-separadora" aria-hidden="true">✧ ❦ ✧</div>
+      <p class="etiqueta">UM CARINHO PARA NOSSA NOVA VIDA</p>
+      <h2>Se desejar nos presentear</h2>
+      <p class="texto-presente">Sua presença já é um presente especial. Mas, se quiser contribuir com essa nova etapa da nossa história, preparamos esta opção com muito carinho.</p>
+      <div class="pix-cartao">
+        <div class="pix-selo">PIX</div>
+        <img class="qr-pix" src="imagens/pix-casal.png" alt="QR Code Pix para presentear Valdenei Junior e Leandro" loading="lazy">
+        <p class="pix-instrucao">APONTE A CÂMERA DO CELULAR PARA O QR CODE</p>
+        <div class="pix-dados">
+          <span class="pix-rotulo">CHAVE PIX · CPF</span>
+          <strong id="chavePix">976.283.521-20</strong>
+          <button class="botao-copiar" id="copiarPix" type="button">⧉ &nbsp; COPIAR CHAVE PIX</button>
+          <span class="pix-beneficiario">Leandro Rodrigues da Silva Correa</span>
+        </div>
+        <p class="pix-agradecimento">Obrigado por fazer parte desse momento tão importante para nós. ♡</p>
+      </div>
+    </section>
+
+    <section class="final secao revelar bloco-final-com-foto">
+      <figure class="foto-integrada foto-final" aria-hidden="true">
+        <img src="imagens/casal-decorativo-3.png" alt="" loading="lazy">
+      </figure>
+      <div class="divisor"><i></i><span>❦</span><i></i></div>
+      <p class="etiqueta">SUA PRESENÇA É O NOSSO PRESENTE</p>
+      <h2>Será inesquecível ter você conosco.</h2>
+      <p>Com carinho,<br><strong>Valdenei Junior & Leandro</strong></p>
+      <a class="botao-calendario" id="confirmarPresenca" href="https://wa.me/556292384909?text=Ol%C3%A1%21%20Gostaria%20de%20confirmar%20minha%20presen%C3%A7a%20no%20casamento%20de%20Valdenei%20Junior%20%26%20Leandro." target="_blank" rel="noopener noreferrer">♡ &nbsp; Confirme sua Presença</a>
+    </section>
+  </main>
+  <footer><span class="footer-ornamento">❦</span> FEITO COM AMOR <span>✦</span> 09.01.2027 <span class="footer-ornamento">❦</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
